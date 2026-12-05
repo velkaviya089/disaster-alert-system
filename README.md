@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🌍 Disaster Alert System (Flask + SQLite + Google Maps)
 
 A beginner-friendly, fully local **college mini project** that detects a
@@ -192,3 +193,6 @@ honest academic project.
 ## 📄 License
 This project is created for educational purposes as part of a college
 mini project. Feel free to use, modify, and extend it for learning.
+=======
+# disaster-alert-system
+>>>>>>> 58dd5c9d15c838baf67bf573029309d25e1c81c6

@@ -1,0 +1,30 @@
+[
+  {
+    "id": 1,
+    "name": "Government Relief Camp - Egmore",
+    "lat": 13.0732,
+    "lng": 80.2609,
+    "capacity": 500
+  },
+  {
+    "id": 2,
+    "name": "Community Safe Shelter - Anna Nagar",
+    "lat": 13.0850,
+    "lng": 80.2101,
+    "capacity": 300
+  },
+  {
+    "id": 3,
+    "name": "School Relief Center - Velachery",
+    "lat": 12.9815,
+    "lng": 80.2180,
+    "capacity": 250
+  },
+  {
+    "id": 4,
+    "name": "District Emergency Shelter - Mylapore",
+    "lat": 13.0339,
+    "lng": 80.2697,
+    "capacity": 400
+  }
+]

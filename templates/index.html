@@ -1,0 +1,45 @@
+{% extends "base.html" %}
+{% block title %}Home - Disaster Alert System{% endblock %}
+
+{% block content %}
+<section class="hero">
+    <h1>🌍 Real-Time Disaster Alert System</h1>
+    <p>
+        Detect your live location, check nearby disaster zones using the
+        Haversine formula, and get instant bilingual (English + Tamil)
+        emergency alerts with the nearest safe route.
+    </p>
+
+    {% if session.get('user_id') %}
+        <a href="{{ url_for('dashboard') }}" class="btn btn-primary">Go to Dashboard</a>
+    {% else %}
+        <div class="hero-buttons">
+            <a href="{{ url_for('login') }}" class="btn btn-primary">Login</a>
+            <a href="{{ url_for('register') }}" class="btn btn-secondary">Register</a>
+        </div>
+    {% endif %}
+</section>
+
+<section class="features">
+    <div class="feature-card">
+        <h3>📍 Live Location Detection</h3>
+        <p>Uses the Browser Geolocation API to detect where you are in real time.</p>
+    </div>
+    <div class="feature-card">
+        <h3>🗺️ Google Maps Integration</h3>
+        <p>See your location, nearby disasters, and safe shelters with color-coded markers.</p>
+    </div>
+    <div class="feature-card">
+        <h3>📐 Haversine Distance Calculation</h3>
+        <p>Accurately calculates real-world distance between you and disaster zones.</p>
+    </div>
+    <div class="feature-card">
+        <h3>🔊 Bilingual Voice + Text Alerts</h3>
+        <p>Emergency alerts shown in English and Tamil, plus a spoken voice alert.</p>
+    </div>
+    <div class="feature-card">
+        <h3>📡 Simulated Offline Alerts</h3>
+        <p>Demonstrates how emergency broadcasts could reach you even without internet.</p>
+    </div>
+</section>
+{% endblock %}

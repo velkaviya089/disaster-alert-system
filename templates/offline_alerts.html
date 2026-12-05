@@ -1,0 +1,54 @@
+{% extends "base.html" %}
+{% block title %}Offline Alerts - Disaster Alert System{% endblock %}
+
+{% block content %}
+<section class="offline-section">
+    <h2>📡 Simulated Offline Emergency Alerts</h2>
+    <p class="dashboard-subtitle">
+        This page simulates the kind of Emergency Broadcast / Cell Broadcast
+        SMS messages that could reach your phone automatically, even when
+        Wi-Fi or mobile data is unavailable, without opening this app.
+        <br>
+        <strong>Note:</strong> This is a simulation for demo purposes. Real
+        offline emergency broadcasts require telecom/government infrastructure
+        (e.g. Cell Broadcast systems) that a college project cannot access.
+    </p>
+
+    <div id="offline-alerts-list" class="offline-alerts-list">
+        <p>Loading simulated alert history...</p>
+    </div>
+</section>
+{% endblock %}
+
+{% block extra_scripts %}
+<script>
+    // Fetch the simulated offline alert history from the backend
+    async function loadOfflineAlerts() {
+        const listEl = document.getElementById('offline-alerts-list');
+        try {
+            const response = await fetch('/api/offline-alerts');
+            const alerts = await response.json();
+
+            if (!alerts || alerts.length === 0) {
+                listEl.innerHTML = '<p>No simulated alerts yet. Please wait a moment - a new one is generated automatically every 30 seconds.</p>';
+                return;
+            }
+
+            listEl.innerHTML = alerts.map(alert => `
+                <div class="offline-alert-card">
+                    <div class="offline-alert-time">${alert.timestamp}</div>
+                    <div class="offline-alert-en">${alert.message_en}</div>
+                    <div class="offline-alert-ta">${alert.message_ta}</div>
+                </div>
+            `).join('');
+        } catch (error) {
+            listEl.innerHTML = '<p>Could not load offline alert history.</p>';
+            console.error(error);
+        }
+    }
+
+    loadOfflineAlerts();
+    // Refresh this list every 15 seconds so new simulated alerts appear automatically
+    setInterval(loadOfflineAlerts, 15000);
+</script>
+{% endblock %}

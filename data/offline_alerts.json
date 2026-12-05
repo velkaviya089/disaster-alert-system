@@ -1,0 +1,402 @@
+[
+  {
+    "id": 51,
+    "timestamp": "2026-09-09 19:36:13",
+    "disaster_name": "Perungudi Industrial Gas Leak",
+    "disaster_type": "Gas Leak",
+    "message_en": "[SIMULATED OFFLINE SMS] Emergency Alert: Gas Leak reported near Perungudi Industrial Gas Leak. Stay alert and follow local safety instructions.",
+    "message_ta": "[சிமுலேஷன் SMS] அவசர எச்சரிக்கை: Perungudi Industrial Gas Leak அருகில் Gas Leak பதிவாகியுள்ளது. எச்சரிக்கையாக இருங்கள்."
+  },
+  {
+    "id": 51,
+    "timestamp": "2026-09-09 19:36:14",
+    "disaster_name": "Marina Beach Flood Zone",
+    "disaster_type": "Flood",
+    "message_en": "[SIMULATED OFFLINE SMS] Emergency Alert: Flood reported near Marina Beach Flood Zone. Stay alert and follow local safety instructions.",
+    "message_ta": "[சிமுலேஷன் SMS] அவசர எச்சரிக்கை: Marina Beach Flood Zone அருகில் Flood பதிவாகியுள்ளது. எச்சரிக்கையாக இருங்கள்."
+  },
+  {
+    "id": 51,
+    "timestamp": "2026-09-09 19:36:43",
+    "disaster_name": "Marina Beach Flood Zone",
+    "disaster_type": "Flood",
+    "message_en": "[SIMULATED OFFLINE SMS] Emergency Alert: Flood reported near Marina Beach Flood Zone. Stay alert and follow local safety instructions.",
+    "message_ta": "[சிமுலேஷன் SMS] அவசர எச்சரிக்கை: Marina Beach Flood Zone அருகில் Flood பதிவாகியுள்ளது. எச்சரிக்கையாக இருங்கள்."
+  },
+  {
+    "id": 51,
+    "timestamp": "2026-09-09 19:36:44",
+    "disaster_name": "T. Nagar Building Collapse Site",
+    "disaster_type": "Structural Collapse",
+    "message_en": "[SIMULATED OFFLINE SMS] Emergency Alert: Structural Collapse reported near T. Nagar Building Collapse Site. Stay alert and follow local safety instructions.",
+    "message_ta": "[சிமுலேஷன் SMS] அவசர எச்சரிக்கை: T. Nagar Building Collapse Site அருகில் Structural Collapse பதிவாகியுள்ளது. எச்சரிக்கையாக இருங்கள்."
+  },
+  {
+    "id": 51,
+    "timestamp": "2026-09-09 19:37:13",
+    "disaster_name": "Perungudi Industrial Gas Leak",
+    "disaster_type": "Gas Leak",
+    "message_en": "[SIMULATED OFFLINE SMS] Emergency Alert: Gas Leak reported near Perungudi Industrial Gas Leak. Stay alert and follow local safety instructions.",
+    "message_ta": "[சிமுலேஷன் SMS] அவசர எச்சரிக்கை: Perungudi Industrial Gas Leak அருகில் Gas Leak பதிவாகியுள்ளது. எச்சரிக்கையாக இருங்கள்."
+  },
+  {
+    "id": 51,
+    "timestamp": "2026-09-09 19:37:14",
+    "disaster_name": "Perungudi Industrial Gas Leak",
+    "disaster_type": "Gas Leak",
+    "message_en": "[SIMULATED OFFLINE SMS] Emergency Alert: Gas Leak reported near Perungudi Industrial Gas Leak. Stay alert and follow local safety instructions.",
+    "message_ta": "[சிமுலேஷன் SMS] அவசர எச்சரிக்கை: Perungudi Industrial Gas Leak அருகில் Gas Leak பதிவாகியுள்ளது. எச்சரிக்கையாக இருங்கள்."
+  },
+  {
+    "id": 51,
+    "timestamp": "2026-09-09 19:37:43",
+    "disaster_name": "Marina Beach Flood Zone",
+    "disaster_type": "Flood",
+    "message_en": "[SIMULATED OFFLINE SMS] Emergency Alert: Flood reported near Marina Beach Flood Zone. Stay alert and follow local safety instructions.",
+    "message_ta": "[சிமுலேஷன் SMS] அவசர எச்சரிக்கை: Marina Beach Flood Zone அருகில் Flood பதிவாகியுள்ளது. எச்சரிக்கையாக இருங்கள்."
+  },
+  {
+    "id": 51,
+    "timestamp": "2026-09-09 19:37:44",
+    "disaster_name": "Marina Beach Flood Zone",
+    "disaster_type": "Flood",
+    "message_en": "[SIMULATED OFFLINE SMS] Emergency Alert: Flood reported near Marina Beach Flood Zone. Stay alert and follow local safety instructions.",
+    "message_ta": "[சிமுலேஷன் SMS] அவசர எச்சரிக்கை: Marina Beach Flood Zone அருகில் Flood பதிவாகியுள்ளது. எச்சரிக்கையாக இருங்கள்."
+  },
+  {
+    "id": 51,
+    "timestamp": "2026-12-05 14:04:12",
+    "disaster_name": "T. Nagar Building Collapse Site",
+    "disaster_type": "Structural Collapse",
+    "message_en": "[SIMULATED OFFLINE SMS] Emergency Alert: Structural Collapse reported near T. Nagar Building Collapse Site. Stay alert and follow local safety instructions.",
+    "message_ta": "[சிமுலேஷன் SMS] அவசர எச்சரிக்கை: T. Nagar Building Collapse Site அருகில் Structural Collapse பதிவாகியுள்ளது. எச்சரிக்கையாக இருங்கள்."
+  },
+  {
+    "id": 51,
+    "timestamp": "2026-12-05 14:04:12",
+    "disaster_name": "Perungudi Industrial Gas Leak",
+    "disaster_type": "Gas Leak",
+    "message_en": "[SIMULATED OFFLINE SMS] Emergency Alert: Gas Leak reported near Perungudi Industrial Gas Leak. Stay alert and follow local safety instructions.",
+    "message_ta": "[சிமுலேஷன் SMS] அவசர எச்சரிக்கை: Perungudi Industrial Gas Leak அருகில் Gas Leak பதிவாகியுள்ளது. எச்சரிக்கையாக இருங்கள்."
+  },
+  {
+    "id": 51,
+    "timestamp": "2026-12-05 14:04:42",
+    "disaster_name": "Marina Beach Flood Zone",
+    "disaster_type": "Flood",
+    "message_en": "[SIMULATED OFFLINE SMS] Emergency Alert: Flood reported near Marina Beach Flood Zone. Stay alert and follow local safety instructions.",
+    "message_ta": "[சிமுலேஷன் SMS] அவசர எச்சரிக்கை: Marina Beach Flood Zone அருகில் Flood பதிவாகியுள்ளது. எச்சரிக்கையாக இருங்கள்."
+  },
+  {
+    "id": 51,
+    "timestamp": "2026-12-05 14:04:42",
+    "disaster_name": "Adyar River Overflow",
+    "disaster_type": "Flood",
+    "message_en": "[SIMULATED OFFLINE SMS] Emergency Alert: Flood reported near Adyar River Overflow. Stay alert and follow local safety instructions.",
+    "message_ta": "[சிமுலேஷன் SMS] அவசர எச்சரிக்கை: Adyar River Overflow அருகில் Flood பதிவாகியுள்ளது. எச்சரிக்கையாக இருங்கள்."
+  },
+  {
+    "id": 51,
+    "timestamp": "2026-12-05 14:05:12",
+    "disaster_name": "Adyar River Overflow",
+    "disaster_type": "Flood",
+    "message_en": "[SIMULATED OFFLINE SMS] Emergency Alert: Flood reported near Adyar River Overflow. Stay alert and follow local safety instructions.",
+    "message_ta": "[சிமுலேஷன் SMS] அவசர எச்சரிக்கை: Adyar River Overflow அருகில் Flood பதிவாகியுள்ளது. எச்சரிக்கையாக இருங்கள்."
+  },
+  {
+    "id": 51,
+    "timestamp": "2026-12-05 14:05:12",
+    "disaster_name": "Guindy Forest Fire Area",
+    "disaster_type": "Fire",
+    "message_en": "[SIMULATED OFFLINE SMS] Emergency Alert: Fire reported near Guindy Forest Fire Area. Stay alert and follow local safety instructions.",
+    "message_ta": "[சிமுலேஷன் SMS] அவசர எச்சரிக்கை: Guindy Forest Fire Area அருகில் Fire பதிவாகியுள்ளது. எச்சரிக்கையாக இருங்கள்."
+  },
+  {
+    "id": 51,
+    "timestamp": "2026-12-05 14:05:42",
+    "disaster_name": "Adyar River Overflow",
+    "disaster_type": "Flood",
+    "message_en": "[SIMULATED OFFLINE SMS] Emergency Alert: Flood reported near Adyar River Overflow. Stay alert and follow local safety instructions.",
+    "message_ta": "[சிமுலேஷன் SMS] அவசர எச்சரிக்கை: Adyar River Overflow அருகில் Flood பதிவாகியுள்ளது. எச்சரிக்கையாக இருங்கள்."
+  },
+  {
+    "id": 51,
+    "timestamp": "2026-12-05 14:05:42",
+    "disaster_name": "Adyar River Overflow",
+    "disaster_type": "Flood",
+    "message_en": "[SIMULATED OFFLINE SMS] Emergency Alert: Flood reported near Adyar River Overflow. Stay alert and follow local safety instructions.",
+    "message_ta": "[சிமுலேஷன் SMS] அவசர எச்சரிக்கை: Adyar River Overflow அருகில் Flood பதிவாகியுள்ளது. எச்சரிக்கையாக இருங்கள்."
+  },
+  {
+    "id": 51,
+    "timestamp": "2026-12-05 14:06:12",
+    "disaster_name": "Guindy Forest Fire Area",
+    "disaster_type": "Fire",
+    "message_en": "[SIMULATED OFFLINE SMS] Emergency Alert: Fire reported near Guindy Forest Fire Area. Stay alert and follow local safety instructions.",
+    "message_ta": "[சிமுலேஷன் SMS] அவசர எச்சரிக்கை: Guindy Forest Fire Area அருகில் Fire பதிவாகியுள்ளது. எச்சரிக்கையாக இருங்கள்."
+  },
+  {
+    "id": 51,
+    "timestamp": "2026-12-05 14:06:12",
+    "disaster_name": "Perungudi Industrial Gas Leak",
+    "disaster_type": "Gas Leak",
+    "message_en": "[SIMULATED OFFLINE SMS] Emergency Alert: Gas Leak reported near Perungudi Industrial Gas Leak. Stay alert and follow local safety instructions.",
+    "message_ta": "[சிமுலேஷன் SMS] அவசர எச்சரிக்கை: Perungudi Industrial Gas Leak அருகில் Gas Leak பதிவாகியுள்ளது. எச்சரிக்கையாக இருங்கள்."
+  },
+  {
+    "id": 51,
+    "timestamp": "2026-12-05 14:06:42",
+    "disaster_name": "Perungudi Industrial Gas Leak",
+    "disaster_type": "Gas Leak",
+    "message_en": "[SIMULATED OFFLINE SMS] Emergency Alert: Gas Leak reported near Perungudi Industrial Gas Leak. Stay alert and follow local safety instructions.",
+    "message_ta": "[சிமுலேஷன் SMS] அவசர எச்சரிக்கை: Perungudi Industrial Gas Leak அருகில் Gas Leak பதிவாகியுள்ளது. எச்சரிக்கையாக இருங்கள்."
+  },
+  {
+    "id": 51,
+    "timestamp": "2026-12-05 14:06:43",
+    "disaster_name": "Marina Beach Flood Zone",
+    "disaster_type": "Flood",
+    "message_en": "[SIMULATED OFFLINE SMS] Emergency Alert: Flood reported near Marina Beach Flood Zone. Stay alert and follow local safety instructions.",
+    "message_ta": "[சிமுலேஷன் SMS] அவசர எச்சரிக்கை: Marina Beach Flood Zone அருகில் Flood பதிவாகியுள்ளது. எச்சரிக்கையாக இருங்கள்."
+  },
+  {
+    "id": 51,
+    "timestamp": "2026-12-05 14:07:12",
+    "disaster_name": "Perungudi Industrial Gas Leak",
+    "disaster_type": "Gas Leak",
+    "message_en": "[SIMULATED OFFLINE SMS] Emergency Alert: Gas Leak reported near Perungudi Industrial Gas Leak. Stay alert and follow local safety instructions.",
+    "message_ta": "[சிமுலேஷன் SMS] அவசர எச்சரிக்கை: Perungudi Industrial Gas Leak அருகில் Gas Leak பதிவாகியுள்ளது. எச்சரிக்கையாக இருங்கள்."
+  },
+  {
+    "id": 51,
+    "timestamp": "2026-12-05 14:07:13",
+    "disaster_name": "Marina Beach Flood Zone",
+    "disaster_type": "Flood",
+    "message_en": "[SIMULATED OFFLINE SMS] Emergency Alert: Flood reported near Marina Beach Flood Zone. Stay alert and follow local safety instructions.",
+    "message_ta": "[சிமுலேஷன் SMS] அவசர எச்சரிக்கை: Marina Beach Flood Zone அருகில் Flood பதிவாகியுள்ளது. எச்சரிக்கையாக இருங்கள்."
+  },
+  {
+    "id": 51,
+    "timestamp": "2026-12-05 14:07:42",
+    "disaster_name": "Perungudi Industrial Gas Leak",
+    "disaster_type": "Gas Leak",
+    "message_en": "[SIMULATED OFFLINE SMS] Emergency Alert: Gas Leak reported near Perungudi Industrial Gas Leak. Stay alert and follow local safety instructions.",
+    "message_ta": "[சிமுலேஷன் SMS] அவசர எச்சரிக்கை: Perungudi Industrial Gas Leak அருகில் Gas Leak பதிவாகியுள்ளது. எச்சரிக்கையாக இருங்கள்."
+  },
+  {
+    "id": 51,
+    "timestamp": "2026-12-05 14:07:43",
+    "disaster_name": "T. Nagar Building Collapse Site",
+    "disaster_type": "Structural Collapse",
+    "message_en": "[SIMULATED OFFLINE SMS] Emergency Alert: Structural Collapse reported near T. Nagar Building Collapse Site. Stay alert and follow local safety instructions.",
+    "message_ta": "[சிமுலேஷன் SMS] அவசர எச்சரிக்கை: T. Nagar Building Collapse Site அருகில் Structural Collapse பதிவாகியுள்ளது. எச்சரிக்கையாக இருங்கள்."
+  },
+  {
+    "id": 51,
+    "timestamp": "2026-12-05 14:13:27",
+    "disaster_name": "Adyar River Overflow",
+    "disaster_type": "Flood",
+    "message_en": "[SIMULATED OFFLINE SMS] Emergency Alert: Flood reported near Adyar River Overflow. Stay alert and follow local safety instructions.",
+    "message_ta": "[சிமுலேஷன் SMS] அவசர எச்சரிக்கை: Adyar River Overflow அருகில் Flood பதிவாகியுள்ளது. எச்சரிக்கையாக இருங்கள்."
+  },
+  {
+    "id": 51,
+    "timestamp": "2026-12-05 14:13:28",
+    "disaster_name": "Perungudi Industrial Gas Leak",
+    "disaster_type": "Gas Leak",
+    "message_en": "[SIMULATED OFFLINE SMS] Emergency Alert: Gas Leak reported near Perungudi Industrial Gas Leak. Stay alert and follow local safety instructions.",
+    "message_ta": "[சிமுலேஷன் SMS] அவசர எச்சரிக்கை: Perungudi Industrial Gas Leak அருகில் Gas Leak பதிவாகியுள்ளது. எச்சரிக்கையாக இருங்கள்."
+  },
+  {
+    "id": 51,
+    "timestamp": "2026-12-05 14:13:57",
+    "disaster_name": "T. Nagar Building Collapse Site",
+    "disaster_type": "Structural Collapse",
+    "message_en": "[SIMULATED OFFLINE SMS] Emergency Alert: Structural Collapse reported near T. Nagar Building Collapse Site. Stay alert and follow local safety instructions.",
+    "message_ta": "[சிமுலேஷன் SMS] அவசர எச்சரிக்கை: T. Nagar Building Collapse Site அருகில் Structural Collapse பதிவாகியுள்ளது. எச்சரிக்கையாக இருங்கள்."
+  },
+  {
+    "id": 51,
+    "timestamp": "2026-12-05 14:13:58",
+    "disaster_name": "Adyar River Overflow",
+    "disaster_type": "Flood",
+    "message_en": "[SIMULATED OFFLINE SMS] Emergency Alert: Flood reported near Adyar River Overflow. Stay alert and follow local safety instructions.",
+    "message_ta": "[சிமுலேஷன் SMS] அவசர எச்சரிக்கை: Adyar River Overflow அருகில் Flood பதிவாகியுள்ளது. எச்சரிக்கையாக இருங்கள்."
+  },
+  {
+    "id": 51,
+    "timestamp": "2026-12-05 14:14:27",
+    "disaster_name": "Adyar River Overflow",
+    "disaster_type": "Flood",
+    "message_en": "[SIMULATED OFFLINE SMS] Emergency Alert: Flood reported near Adyar River Overflow. Stay alert and follow local safety instructions.",
+    "message_ta": "[சிமுலேஷன் SMS] அவசர எச்சரிக்கை: Adyar River Overflow அருகில் Flood பதிவாகியுள்ளது. எச்சரிக்கையாக இருங்கள்."
+  },
+  {
+    "id": 51,
+    "timestamp": "2026-12-05 14:14:28",
+    "disaster_name": "Adyar River Overflow",
+    "disaster_type": "Flood",
+    "message_en": "[SIMULATED OFFLINE SMS] Emergency Alert: Flood reported near Adyar River Overflow. Stay alert and follow local safety instructions.",
+    "message_ta": "[சிமுலேஷன் SMS] அவசர எச்சரிக்கை: Adyar River Overflow அருகில் Flood பதிவாகியுள்ளது. எச்சரிக்கையாக இருங்கள்."
+  },
+  {
+    "id": 51,
+    "timestamp": "2026-12-05 14:14:57",
+    "disaster_name": "T. Nagar Building Collapse Site",
+    "disaster_type": "Structural Collapse",
+    "message_en": "[SIMULATED OFFLINE SMS] Emergency Alert: Structural Collapse reported near T. Nagar Building Collapse Site. Stay alert and follow local safety instructions.",
+    "message_ta": "[சிமுலேஷன் SMS] அவசர எச்சரிக்கை: T. Nagar Building Collapse Site அருகில் Structural Collapse பதிவாகியுள்ளது. எச்சரிக்கையாக இருங்கள்."
+  },
+  {
+    "id": 51,
+    "timestamp": "2026-12-05 14:14:58",
+    "disaster_name": "Guindy Forest Fire Area",
+    "disaster_type": "Fire",
+    "message_en": "[SIMULATED OFFLINE SMS] Emergency Alert: Fire reported near Guindy Forest Fire Area. Stay alert and follow local safety instructions.",
+    "message_ta": "[சிமுலேஷன் SMS] அவசர எச்சரிக்கை: Guindy Forest Fire Area அருகில் Fire பதிவாகியுள்ளது. எச்சரிக்கையாக இருங்கள்."
+  },
+  {
+    "id": 51,
+    "timestamp": "2026-12-05 14:15:27",
+    "disaster_name": "T. Nagar Building Collapse Site",
+    "disaster_type": "Structural Collapse",
+    "message_en": "[SIMULATED OFFLINE SMS] Emergency Alert: Structural Collapse reported near T. Nagar Building Collapse Site. Stay alert and follow local safety instructions.",
+    "message_ta": "[சிமுலேஷன் SMS] அவசர எச்சரிக்கை: T. Nagar Building Collapse Site அருகில் Structural Collapse பதிவாகியுள்ளது. எச்சரிக்கையாக இருங்கள்."
+  },
+  {
+    "id": 51,
+    "timestamp": "2026-12-05 14:15:28",
+    "disaster_name": "T. Nagar Building Collapse Site",
+    "disaster_type": "Structural Collapse",
+    "message_en": "[SIMULATED OFFLINE SMS] Emergency Alert: Structural Collapse reported near T. Nagar Building Collapse Site. Stay alert and follow local safety instructions.",
+    "message_ta": "[சிமுலேஷன் SMS] அவசர எச்சரிக்கை: T. Nagar Building Collapse Site அருகில் Structural Collapse பதிவாகியுள்ளது. எச்சரிக்கையாக இருங்கள்."
+  },
+  {
+    "id": 51,
+    "timestamp": "2026-12-05 14:15:57",
+    "disaster_name": "Marina Beach Flood Zone",
+    "disaster_type": "Flood",
+    "message_en": "[SIMULATED OFFLINE SMS] Emergency Alert: Flood reported near Marina Beach Flood Zone. Stay alert and follow local safety instructions.",
+    "message_ta": "[சிமுலேஷன் SMS] அவசர எச்சரிக்கை: Marina Beach Flood Zone அருகில் Flood பதிவாகியுள்ளது. எச்சரிக்கையாக இருங்கள்."
+  },
+  {
+    "id": 51,
+    "timestamp": "2026-12-05 14:15:58",
+    "disaster_name": "Guindy Forest Fire Area",
+    "disaster_type": "Fire",
+    "message_en": "[SIMULATED OFFLINE SMS] Emergency Alert: Fire reported near Guindy Forest Fire Area. Stay alert and follow local safety instructions.",
+    "message_ta": "[சிமுலேஷன் SMS] அவசர எச்சரிக்கை: Guindy Forest Fire Area அருகில் Fire பதிவாகியுள்ளது. எச்சரிக்கையாக இருங்கள்."
+  },
+  {
+    "id": 51,
+    "timestamp": "2026-12-05 14:16:27",
+    "disaster_name": "Guindy Forest Fire Area",
+    "disaster_type": "Fire",
+    "message_en": "[SIMULATED OFFLINE SMS] Emergency Alert: Fire reported near Guindy Forest Fire Area. Stay alert and follow local safety instructions.",
+    "message_ta": "[சிமுலேஷன் SMS] அவசர எச்சரிக்கை: Guindy Forest Fire Area அருகில் Fire பதிவாகியுள்ளது. எச்சரிக்கையாக இருங்கள்."
+  },
+  {
+    "id": 51,
+    "timestamp": "2026-12-05 14:16:28",
+    "disaster_name": "Perungudi Industrial Gas Leak",
+    "disaster_type": "Gas Leak",
+    "message_en": "[SIMULATED OFFLINE SMS] Emergency Alert: Gas Leak reported near Perungudi Industrial Gas Leak. Stay alert and follow local safety instructions.",
+    "message_ta": "[சிமுலேஷன் SMS] அவசர எச்சரிக்கை: Perungudi Industrial Gas Leak அருகில் Gas Leak பதிவாகியுள்ளது. எச்சரிக்கையாக இருங்கள்."
+  },
+  {
+    "id": 51,
+    "timestamp": "2026-12-05 14:16:57",
+    "disaster_name": "Perungudi Industrial Gas Leak",
+    "disaster_type": "Gas Leak",
+    "message_en": "[SIMULATED OFFLINE SMS] Emergency Alert: Gas Leak reported near Perungudi Industrial Gas Leak. Stay alert and follow local safety instructions.",
+    "message_ta": "[சிமுலேஷன் SMS] அவசர எச்சரிக்கை: Perungudi Industrial Gas Leak அருகில் Gas Leak பதிவாகியுள்ளது. எச்சரிக்கையாக இருங்கள்."
+  },
+  {
+    "id": 51,
+    "timestamp": "2026-12-05 14:16:58",
+    "disaster_name": "T. Nagar Building Collapse Site",
+    "disaster_type": "Structural Collapse",
+    "message_en": "[SIMULATED OFFLINE SMS] Emergency Alert: Structural Collapse reported near T. Nagar Building Collapse Site. Stay alert and follow local safety instructions.",
+    "message_ta": "[சிமுலேஷன் SMS] அவசர எச்சரிக்கை: T. Nagar Building Collapse Site அருகில் Structural Collapse பதிவாகியுள்ளது. எச்சரிக்கையாக இருங்கள்."
+  },
+  {
+    "id": 51,
+    "timestamp": "2026-12-05 14:17:27",
+    "disaster_name": "Marina Beach Flood Zone",
+    "disaster_type": "Flood",
+    "message_en": "[SIMULATED OFFLINE SMS] Emergency Alert: Flood reported near Marina Beach Flood Zone. Stay alert and follow local safety instructions.",
+    "message_ta": "[சிமுலேஷன் SMS] அவசர எச்சரிக்கை: Marina Beach Flood Zone அருகில் Flood பதிவாகியுள்ளது. எச்சரிக்கையாக இருங்கள்."
+  },
+  {
+    "id": 51,
+    "timestamp": "2026-12-05 14:17:28",
+    "disaster_name": "Perungudi Industrial Gas Leak",
+    "disaster_type": "Gas Leak",
+    "message_en": "[SIMULATED OFFLINE SMS] Emergency Alert: Gas Leak reported near Perungudi Industrial Gas Leak. Stay alert and follow local safety instructions.",
+    "message_ta": "[சிமுலேஷன் SMS] அவசர எச்சரிக்கை: Perungudi Industrial Gas Leak அருகில் Gas Leak பதிவாகியுள்ளது. எச்சரிக்கையாக இருங்கள்."
+  },
+  {
+    "id": 51,
+    "timestamp": "2026-12-05 14:17:57",
+    "disaster_name": "Guindy Forest Fire Area",
+    "disaster_type": "Fire",
+    "message_en": "[SIMULATED OFFLINE SMS] Emergency Alert: Fire reported near Guindy Forest Fire Area. Stay alert and follow local safety instructions.",
+    "message_ta": "[சிமுலேஷன் SMS] அவசர எச்சரிக்கை: Guindy Forest Fire Area அருகில் Fire பதிவாகியுள்ளது. எச்சரிக்கையாக இருங்கள்."
+  },
+  {
+    "id": 51,
+    "timestamp": "2026-12-05 14:17:58",
+    "disaster_name": "Marina Beach Flood Zone",
+    "disaster_type": "Flood",
+    "message_en": "[SIMULATED OFFLINE SMS] Emergency Alert: Flood reported near Marina Beach Flood Zone. Stay alert and follow local safety instructions.",
+    "message_ta": "[சிமுலேஷன் SMS] அவசர எச்சரிக்கை: Marina Beach Flood Zone அருகில் Flood பதிவாகியுள்ளது. எச்சரிக்கையாக இருங்கள்."
+  },
+  {
+    "id": 51,
+    "timestamp": "2026-12-05 14:18:27",
+    "disaster_name": "Perungudi Industrial Gas Leak",
+    "disaster_type": "Gas Leak",
+    "message_en": "[SIMULATED OFFLINE SMS] Emergency Alert: Gas Leak reported near Perungudi Industrial Gas Leak. Stay alert and follow local safety instructions.",
+    "message_ta": "[சிமுலேஷன் SMS] அவசர எச்சரிக்கை: Perungudi Industrial Gas Leak அருகில் Gas Leak பதிவாகியுள்ளது. எச்சரிக்கையாக இருங்கள்."
+  },
+  {
+    "id": 51,
+    "timestamp": "2026-12-05 14:18:28",
+    "disaster_name": "Perungudi Industrial Gas Leak",
+    "disaster_type": "Gas Leak",
+    "message_en": "[SIMULATED OFFLINE SMS] Emergency Alert: Gas Leak reported near Perungudi Industrial Gas Leak. Stay alert and follow local safety instructions.",
+    "message_ta": "[சிமுலேஷன் SMS] அவசர எச்சரிக்கை: Perungudi Industrial Gas Leak அருகில் Gas Leak பதிவாகியுள்ளது. எச்சரிக்கையாக இருங்கள்."
+  },
+  {
+    "id": 51,
+    "timestamp": "2026-12-05 14:18:57",
+    "disaster_name": "Marina Beach Flood Zone",
+    "disaster_type": "Flood",
+    "message_en": "[SIMULATED OFFLINE SMS] Emergency Alert: Flood reported near Marina Beach Flood Zone. Stay alert and follow local safety instructions.",
+    "message_ta": "[சிமுலேஷன் SMS] அவசர எச்சரிக்கை: Marina Beach Flood Zone அருகில் Flood பதிவாகியுள்ளது. எச்சரிக்கையாக இருங்கள்."
+  },
+  {
+    "id": 51,
+    "timestamp": "2026-12-05 14:18:58",
+    "disaster_name": "Perungudi Industrial Gas Leak",
+    "disaster_type": "Gas Leak",
+    "message_en": "[SIMULATED OFFLINE SMS] Emergency Alert: Gas Leak reported near Perungudi Industrial Gas Leak. Stay alert and follow local safety instructions.",
+    "message_ta": "[சிமுலேஷன் SMS] அவசர எச்சரிக்கை: Perungudi Industrial Gas Leak அருகில் Gas Leak பதிவாகியுள்ளது. எச்சரிக்கையாக இருங்கள்."
+  },
+  {
+    "id": 51,
+    "timestamp": "2026-12-05 14:19:27",
+    "disaster_name": "Guindy Forest Fire Area",
+    "disaster_type": "Fire",
+    "message_en": "[SIMULATED OFFLINE SMS] Emergency Alert: Fire reported near Guindy Forest Fire Area. Stay alert and follow local safety instructions.",
+    "message_ta": "[சிமுலேஷன் SMS] அவசர எச்சரிக்கை: Guindy Forest Fire Area அருகில் Fire பதிவாகியுள்ளது. எச்சரிக்கையாக இருங்கள்."
+  },
+  {
+    "id": 51,
+    "timestamp": "2026-12-05 14:19:28",
+    "disaster_name": "Adyar River Overflow",
+    "disaster_type": "Flood",
+    "message_en": "[SIMULATED OFFLINE SMS] Emergency Alert: Flood reported near Adyar River Overflow. Stay alert and follow local safety instructions.",
+    "message_ta": "[சிமுலேஷன் SMS] அவசர எச்சரிக்கை: Adyar River Overflow அருகில் Flood பதிவாகியுள்ளது. எச்சரிக்கையாக இருங்கள்."
+  }
+]

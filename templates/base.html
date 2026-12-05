@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}Disaster Alert System{% endblock %}</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    {% block extra_head %}{% endblock %}
+</head>
+<body>
+
+    <!-- ===== Top Navigation Bar ===== -->
+    <nav class="navbar">
+        <div class="navbar-brand">
+            <span class="brand-icon">⚠️</span>
+            <a href="{{ url_for('index') }}">Disaster Alert System</a>
+        </div>
+        <div class="navbar-links">
+            {% if session.get('user_id') %}
+                <a href="{{ url_for('dashboard') }}">Dashboard</a>
+                <a href="{{ url_for('offline_alerts_page') }}">Offline Alerts</a>
+                <span class="navbar-user">Hi, {{ session.get('username') }}</span>
+                <a href="{{ url_for('logout') }}" class="btn-link-danger">Logout</a>
+            {% else %}
+                <a href="{{ url_for('login') }}">Login</a>
+                <a href="{{ url_for('register') }}" class="btn-link-primary">Register</a>
+            {% endif %}
+        </div>
+    </nav>
+
+    <!-- ===== Flash Messages (success / error) ===== -->
+    <div class="flash-container">
+        {% with messages = get_flashed_messages(with_categories=true) %}
+            {% if messages %}
+                {% for category, message in messages %}
+                    <div class="flash-message flash-{{ category }}">{{ message }}</div>
+                {% endfor %}
+            {% endif %}
+        {% endwith %}
+    </div>
+
+    <!-- ===== Page Content ===== -->
+    <main class="page-content">
+        {% block content %}{% endblock %}
+    </main>
+
+    <footer class="footer">
+        <p>Disaster Alert System &copy; College Mini Project - For educational demo purposes only.</p>
+    </footer>
+
+    {% block extra_scripts %}{% endblock %}
+</body>
+</html>

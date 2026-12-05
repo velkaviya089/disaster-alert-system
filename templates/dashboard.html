@@ -1,0 +1,47 @@
+{% extends "base.html" %}
+{% block title %}Dashboard - Disaster Alert System{% endblock %}
+
+{% block content %}
+<section class="dashboard">
+    <h2>Welcome, {{ username }} 👋</h2>
+    <p class="dashboard-subtitle">
+        Your live location is checked automatically against nearby disaster zones.
+    </p>
+
+    <!-- ===== Status / Alert Box ===== -->
+    <div id="status-box" class="status-box status-loading">
+        <p>📍 Requesting your live location... please allow location access in your browser.</p>
+    </div>
+
+    <div id="alert-box" class="alert-box" style="display:none;">
+        <div id="alert-message-en" class="alert-message-en"></div>
+        <div id="alert-message-ta" class="alert-message-ta"></div>
+        <div id="alert-details" class="alert-details"></div>
+    </div>
+
+    <!-- ===== Map Legend ===== -->
+    <div class="legend">
+        <span><span class="legend-dot legend-blue"></span> Your Location</span>
+        <span><span class="legend-dot legend-red"></span> Disaster Zone</span>
+        <span><span class="legend-dot legend-green"></span> Safe Location</span>
+    </div>
+
+    <!-- ===== Map Container ===== -->
+    <div id="map"></div>
+
+    <div class="dashboard-actions">
+        <button id="refresh-location-btn" class="btn btn-primary">🔄 Refresh My Location</button>
+        <button id="enable-notifications-btn" class="btn btn-secondary">🔔 Enable Browser Notifications</button>
+    </div>
+</section>
+{% endblock %}
+
+{% block extra_scripts %}
+<!--
+    IMPORTANT: Replace YOUR_GOOGLE_MAPS_API_KEY below with your own key
+    from https://console.cloud.google.com/  (enable "Maps JavaScript API"
+    and "Directions API"). The map will not load without a valid key.
+-->
+<script src="https://maps.googleapis.com/maps/api/js?key=YOUR_GOOGLE_MAPS_API_KEY&callback=initMap&libraries=geometry" async defer></script>
+<script src="{{ url_for('static', filename='js/dashboard.js') }}"></script>
+{% endblock %}
